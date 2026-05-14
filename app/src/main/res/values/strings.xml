@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Arogya Sahay</string>
+    <string name="namaste">Namaste</string>
+    <string name="medications">Medications</string>
+    <string name="vital_logs">Vital Logs</string>
+    <string name="asha_connect">ASHA Connect</string>
+    <string name="summary">Summary</string>
+    <string name="emergency_sos">EMERGENCY SOS</string>
+    <string name="nearby_hospitals">Nearby Hospitals</string>
+    <string name="hospital_info">Hospital Search Info</string>
+    <string name="open_maps">Open in Google Maps</string>
+    <string name="logout">Logout</string>
+    <string name="choose_language">Choose Language</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Asha Screen -->
+    <string name="health_camps">Health Camps (Live)</string>
+    <string name="no_camps">No upcoming camps found. Tap the refresh icon to see demo data.</string>
+    <string name="asha_workers">ASHA Workers</string>
+    <string name="area">Area: %1$s</string>
+    <string name="phone">Phone: %1$s</string>
+    <!-- Summary Screen -->
+    <string name="health_summary">Health Summary</string>
+    <string name="name_label">Name: %1$s</string>
+    <string name="medicines_label">Medicines:</string>
+    <string name="no_medicines">- No medicines added</string>
+    <string name="latest_vitals_label">Latest Vitals:</string>
+    <string name="no_vitals">- No vitals recorded</string>
+    <string name="bp_label">• BP: %1$s</string>
+    <string name="heart_rate_label">• Heart Rate: %1$s bpm</string>
+    <string name="temp_label">• Temp: %1$s °C</string>
+    <string name="share_summary">Share Health Summary</string>
+    <string name="share_via">Share via</string>
+    <string name="generated_on">\nGenerated on: %1$s\n</string>
+</resources>

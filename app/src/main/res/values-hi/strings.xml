@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">आरोग्य सहाय</string>
+    <string name="namaste">नमस्ते</string>
+    <string name="medications">दवाइयाँ</string>
+    <string name="vital_logs">स्वास्थ्य रिकॉर्ड</string>
+    <string name="asha_connect">आशा संपर्क</string>
+    <string name="summary">सारांश</string>
+    <string name="emergency_sos">आपातकाल SOS</string>
+    <string name="nearby_hospitals">नज़दीकी अस्पताल</string>
+    <string name="hospital_info">अस्पताल जानकारी</string>
+    <string name="open_maps">गूगल मैप खोलें</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="choose_language">भाषा चुनें</string>
+    <string name="cancel">रद्द करें</string>
+
+    <!-- Asha Screen -->
+    <string name="health_camps">स्वास्थ्य शिविर (लाइव)</string>
+    <string name="no_camps">कोई आगामी शिविर नहीं मिला। डेमो डेटा देखने के लिए रिफ्रेश आइकन पर टैप करें।</string>
+    <string name="asha_workers">आशा कार्यकर्ता</string>
+    <string name="area">क्षेत्र: %1$s</string>
+    <string name="phone">फोन: %1$s</string>
+
+    <!-- Summary Screen -->
+    <string name="health_summary">स्वास्थ्य सारांश</string>
+    <string name="name_label">नाम: %1$s</string>
+    <string name="medicines_label">दवाइयाँ:</string>
+    <string name="no_medicines">- कोई दवा नहीं जोड़ी गई</string>
+    <string name="latest_vitals_label">नवीनतम स्वास्थ्य रिकॉर्ड:</string>
+    <string name="no_vitals">- कोई रिकॉर्ड नहीं मिला</string>
+    <string name="bp_label">• बीपी (BP): %1$s</string>
+    <string name="heart_rate_label">• हृदय गति: %1$s bpm</string>
+    <string name="temp_label">• तापमान: %1$s °C</string>
+    <string name="share_summary">स्वास्थ्य सारांश साझा करें</string>
+    <string name="share_via">इसके माध्यम से साझा करें</string>
+    <string name="generated_on">\nदिनांक पर जनरेट किया गया: %1$s\n</string>
+</resources>

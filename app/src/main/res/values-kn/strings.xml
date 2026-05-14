@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">ಆರೋಗ್ಯ ಸಹಾಯ್</string>
+    <string name="namaste">ನಮಸ್ಕಾರ</string>
+    <string name="medications">ಔಷಧಿಗಳು</string>
+    <string name="vital_logs">ಆರೋಗ್ಯ ದಾಖಲೆಗಳು</string>
+    <string name="asha_connect">ಆಶಾ ಸಂಪರ್ಕ</string>
+    <string name="summary">ಸಾರಾಂಶ</string>
+    <string name="emergency_sos">ತುರ್ತು SOS</string>
+    <string name="nearby_hospitals">ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆಗಳು</string>
+    <string name="hospital_info">ಆಸ್ಪತ್ರೆ ಮಾಹಿತಿ</string>
+    <string name="open_maps">ಗೂಗಲ್ ನಕ್ಷೆಗಳಲ್ಲಿ ತೆರೆಯಿರಿ</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="choose_language">ಭಾಷೆಯನ್ನು ಆರಿಸಿ</string>
+    <string name="cancel">ರದ್ದುಮಾಡಿ</string>
+
+    <!-- Asha Screen -->
+    <string name="health_camps">ಆರೋಗ್ಯ ಶಿಬಿರಗಳು (ಲೈವ್)</string>
+    <string name="no_camps">ಯಾವುದೇ ಮುಂಬರುವ ಶಿಬಿರಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ಡೆಮೊ ಡೇಟಾವನ್ನು ನೋಡಲು ರಿಫ್ರೆಶ್ ಐಕಾನ್ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="asha_workers">ಆಶಾ ಕಾರ್ಯಕರ್ತೆಯರು</string>
+    <string name="area">ಪ್ರದೇಶ: %1$s</string>
+    <string name="phone">ದೂರವಾಣಿ: %1$s</string>
+
+    <!-- Summary Screen -->
+    <string name="health_summary">ಆರೋಗ್ಯ ಸಾರಾಂಶ</string>
+    <string name="name_label">ಹೆಸರು: %1$s</string>
+    <string name="medicines_label">ಔಷಧಿಗಳು:</string>
+    <string name="no_medicines">- ಯಾವುದೇ ಔಷಧಿಗಳನ್ನು ಸೇರಿಸಲಾಗಿಲ್ಲ</string>
+    <string name="latest_vitals_label">ಇತ್ತೀಚಿನ ಆರೋಗ್ಯ ದಾಖಲೆಗಳು:</string>
+    <string name="no_vitals">- ಯಾವುದೇ ದಾಖಲೆಗಳಿಲ್ಲ</string>
+    <string name="bp_label">• ಬಿಪಿ: %1$s</string>
+    <string name="heart_rate_label">• ಹೃದಯ ಬಡಿತ: %1$s bpm</string>
+    <string name="temp_label">• ತಾಪಮಾನ: %1$s °C</string>
+    <string name="share_summary">ಆರೋಗ್ಯ ಸಾರಾಂಶವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="share_via">ಮೂಲಕ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="generated_on">\nರಂದು ರಚಿಸಲಾಗಿದೆ: %1$s\n</string>
+</resources>

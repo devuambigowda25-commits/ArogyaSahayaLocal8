@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Medical Cross -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,54 L69,54 M54,39 L54,69"
+        android:strokeWidth="12"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+
+    <!-- Network / Connectivity Dots -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,25 A3,3 0 1,1 24.99,25 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M83,25 A3,3 0 1,1 82.99,25 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,83 A3,3 0 1,1 24.99,83 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M83,83 A3,3 0 1,1 82.99,83 Z" />
+
+    <!-- Subtle Connection Lines -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:pathData="M25,25 L35,35 M83,25 L73,35 M25,83 L35,73 M83,83 L73,73"
+        android:strokeAlpha="0.6"/>
+
+</vector>
