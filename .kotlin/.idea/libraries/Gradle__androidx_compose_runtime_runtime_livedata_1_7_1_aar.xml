@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.compose.runtime:runtime-livedata:1.7.1@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.3.1/transforms/cb7b7e20f1864b7b03c30277b266087d/workspace/transformed/jetified-runtime-livedata-1.7.1/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.3.1/transforms/cb7b7e20f1864b7b03c30277b266087d/workspace/transformed/jetified-runtime-livedata-1.7.1/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.3.1/transforms/cb7b7e20f1864b7b03c30277b266087d/workspace/transformed/jetified-runtime-livedata-1.7.1/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.compose.runtime/runtime-livedata/1.7.1/4e7c7e43b5181c9909678e231a69502a0c677c6b/runtime-livedata-1.7.1-sources.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.compose.runtime/runtime-livedata/1.7.1/c50a93b047ad866e4632e91e04a24825d54dec84/runtime-livedata-1.7.1-samples-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
